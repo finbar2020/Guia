@@ -3,8 +3,8 @@
 ## 1) Identificacao
 - **Processo Seletivo:** 03004/2025 - Mentor Educacional de TI (Horista) - Desenvolvimento Mobile (Dart e Flutter)
 - **Tema da Aula Teste:** Aplicativo mobile feito com Dart, Flutter e Firebase com funcionalidades de GPS, Camera, Notificacoes e APIs
-- **Candidato(a):** [Seu nome completo]
-- **Data da apresentacao:** [Preencher]
+- **Candidato(a):** Vinicius Guidolin dos Santos
+- **Data da apresentacao:** 13/02/2026
 - **Duracao da aula teste:** 20 minutos
 - **Publico-alvo simulado:** Turma iniciante/intermediaria em Flutter
 
@@ -125,14 +125,4 @@ Se houver falha de internet ou Firebase:
   - Seguranca (regras do Firestore e Storage)
   - Qualidade (testes, monitoramento, logs)
   - Estrategias pedagogicas para turmas com niveis diferentes
-
----
-
-## 12) Checklist de Preparacao (antes da apresentacao)
-- [ ] Projeto compila no dispositivo/emulador
-- [ ] Firebase conectado e colecoes de teste criadas
-- [ ] Permissoes de GPS e Camera validadas
-- [ ] API de exemplo respondendo corretamente
-- [ ] Slides enxutos (max. 8 a 10)
-- [ ] Cronometro treinado para 20 min
 

@@ -1,8 +1,8 @@
 # Portfolio de Projetos - Dart e Flutter
 
 ## Dados do(a) Candidato(a)
-- **Nome:** [Seu nome completo]
-- **Contato:** [Seu e-mail] | [Seu telefone] | [LinkedIn/GitHub]
+- **Nome:** Vinicius Guidolin dos Santos
+- **Contato:** viguidolin@gmail.com | 44 99128-8919 | https://www.linkedin.com/in/vinicius-guidolin-ab5472ab/
 - **Objetivo deste documento:** Apresentar 2 cases de apps Flutter com foco em contexto, solucao, ferramentas e resultados.
 
 ---
